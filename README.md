@@ -110,9 +110,8 @@ Main_Classification_Comparison
 ## Overall MSGDNN framework
 
 <p align="center">
-  <img width="1393" height="851" alt="1" src="https://github.com/user-attachments/assets/e747308d-1165-480e-8e6e-05a3ba83758e" />
+<img width="1496" height="912" alt="figure 1" src="https://github.com/user-attachments/assets/9224b087-fa46-46fd-a07b-0af9b16701db" />
 
-   
 </p>
 
 Overall block diagram of the proposed **MSGDNN** framework for automatic diagnosis of Multiple Sclerosis (MS) and Myelitis from spinal MRI images. The framework consists of image preprocessing, granular feature extraction using InceptionV3, GNCA-based feature selection, FLN classification, and final disease prediction.
@@ -122,8 +121,8 @@ Overall block diagram of the proposed **MSGDNN** framework for automatic diagnos
 ## Granular InceptionV3 backbone
 
 <p align="center">
-  <img width="1367" height="415" alt="2" src="https://github.com/user-attachments/assets/d1b2e415-8af2-4d6f-b04a-59491f80a637" />
 
+<img width="80%" alt="Figure 2" src="https://github.com/user-attachments/assets/45fc5335-25c6-4da8-8f98-18a63a38b8f9" />
 
 </p>
 
@@ -134,8 +133,7 @@ Baseline architecture of the pretrained **InceptionV3** network used as the back
 ## Proposed FLN classifier
 
 <p align="center">
-   <img width="926" height="582" alt="3" src="https://github.com/user-attachments/assets/ae8df981-8447-4c34-9d57-5c27b946d5b5" />
-
+   <img width="60%" alt="Figur 3" src="https://github.com/user-attachments/assets/8966cab0-a558-47b5-8478-a5db3af30e0a" />
 </p>
 
 Architecture of the proposed **Fast Learning Network (FLN)** classifier, consisting of an input layer, a single hidden layer with ReLU activation, and a three-node Softmax output layer corresponding to **MS**, **Myelitis**, and **Healthy** classes. The hidden-to-output weights are optimized analytically using the Moore–Penrose pseudoinverse.
@@ -147,7 +145,8 @@ Architecture of the proposed **Fast Learning Network (FLN)** classifier, consist
 ## Grad-CAM visualizations
 
 <p align="center">
-   <img width="692" height="690" alt="4" src="https://github.com/user-attachments/assets/c021a0e0-dc73-4762-aa37-34f3cae343b8" />
+   
+<img width="70%" alt="Screenshot 2026-07-29 160057" src="https://github.com/user-attachments/assets/aeca9dd8-2fb0-4a2d-be4f-16f0b0622356" />
 
 </p>
 
@@ -172,7 +171,8 @@ If you use this code in your research, please cite:
 
 ## Contact
 
-**Corresponding author**
+For questions regarding the code, implementation details, or the published paper, please open a GitHub Issue or contact:
 
-**Mansoor Fateh**  
-📧 mansoor_fateh@shahroodut.ac.ir
+**Mahshid Dehghanpour**
+
+📧 mahshid.dehghanpour@gmail.com
