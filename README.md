@@ -146,7 +146,10 @@ Architecture of the proposed **Fast Learning Network (FLN)** classifier, consist
 
 <p align="center">
    
-<img width="70%" alt="Screenshot 2026-07-29 160057" src="https://github.com/user-attachments/assets/aeca9dd8-2fb0-4a2d-be4f-16f0b0622356" />
+<img width="621" height="692" alt="gradcam" src="https://github.com/user-attachments/assets/b52b8801-8f59-46c2-9502-94e357e3ba2d" />
+
+
+
 
 </p>
 
