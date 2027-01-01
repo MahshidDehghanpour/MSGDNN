@@ -111,8 +111,7 @@ Main_Classification_Comparison
 ## Overall MSGDNN framework
 
 <p align="center">
-<img width="90%" alt="Figure 1" src="figures/framework.png" />
-
+<img width="90%" height="705" alt="Figure 1" src="https://github.com/user-attachments/assets/a0cbe408-b6a9-4d45-b689-c728433e6bcb" />
 </p>
 
 Overall block diagram of the proposed **MSGDNN** framework for automatic diagnosis of Multiple Sclerosis (MS) and Myelitis from spinal MRI images. The framework consists of image preprocessing, granular feature extraction using InceptionV3, GNCA-based feature selection, FLN classification, and final disease prediction.
